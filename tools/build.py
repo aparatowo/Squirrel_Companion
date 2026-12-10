@@ -217,7 +217,7 @@ def e(t):
 def page(t):
     up = t["up"]
     privacy = up + "privacy-policy.html" + ("#polski" if t["lang"] == "pl" else "#english")
-    shots = "\n".join(f'    <img src="{up}img/{t["lang"]}/{s}.jpg" alt="{e(a)}" loading="lazy" width="360" height="800">'
+    shots = "\n".join(f'    <img src="{up}img/{t["lang"]}/{s}.jpg" alt="{e(a)}" loading="lazy" width="360" height="720">'
                       for s, a in zip(SHOTS, t["shots_alt"]))
     groups = "\n".join(f'  <h3>{e(g)}</h3>\n  <ul class="features">\n' + "\n".join(f"    <li><b>{e(b)}</b> - {e(x)}</li>" for b, x in items)
                        + "\n  </ul>" for g, items in t["groups"])
