@@ -27,6 +27,7 @@ T = {
     ("Mind dump", "the thought that keeps circling, out of your head in seconds - 200 characters, Enter, back"),
     ("Notes", "text, voice and photo notes, with colour labels; lists in order - newest, oldest, by colour, longest, shortest"),
     ("Success journal", "a list a day of what went well - the small things count"),
+    ("Delete, and take it back", "the bin on any list: tap what should go (it turns red, a tap on a checkbox does not tick it), confirm; Undo in the corner brings it back until you return to the home screen"),
    ]),
    ("Time and focus", [
     ("A clock with bars", "battery, today's focus, the hour and the quarter at a glance"),
@@ -38,12 +39,13 @@ T = {
     ("Just 5 minutes", "to get a task started; intentions - \"if this, then that\""),
     ("Body doubling", "a squirrel that works beside you; a gentle \"still working?\" after hours of focus"),
     ("Breathing", "twelve calm exercises with a circle to follow - Box, 4-7-8, Calm, the Sigh, 7-11, Resonance, Alternate nostril, the Bee..."),
-    ("Statistics with acorns", "something gathered, nothing to lose"),
+    ("Statistics with acorns", "something to gather, nothing to lose"),
    ]),
    ("Home screen and widgets", [
     ("The running timer", "pause, next and stop right on the home screen - the timer goes on without its screen"),
     ("Widgets", "a clock with acorns, quick notes, focus and time, a \"+\" quick menu, the Nuts hourglass, and a To-Do list to tick"),
     ("A lock-screen card", "what comes next, today's focus, three buttons"),
+    ("From the author", "why Squirrel! exists - at the very bottom of the home screen"),
    ]),
    ("Alerts", [
     ("Every alert its own", "sound and volume, vibration, a flash of the screen or the torch, a voice, your own sounds"),
@@ -100,6 +102,7 @@ T = {
     ("Mind dump", "myśl, która krąży w kółko, wyrzucona z głowy w kilka sekund - 200 znaków, Enter, z powrotem"),
     ("Notatki", "tekstowe, głosowe i ze zdjęciem, z kolorowymi etykietami; kolejność - najnowsze, najstarsze, kolorami, najdłuższe, najkrótsze"),
     ("Dziennik sukcesów", "lista na każdy dzień tego, co się udało - małe rzeczy też się liczą"),
+    ("Usuwanie z cofaniem", "kosz na każdej liście: dotknij tego, co ma zniknąć (zmieni kolor na czerwony, dotknięcie pola wyboru go nie odhacza), potwierdź; Cofnij w rogu przywraca je do powrotu na ekran główny"),
    ]),
    ("Czas i skupienie", [
     ("Zegar z paskami", "bateria, dzisiejszy fokus, godzina i kwadrans jednym spojrzeniem"),
@@ -111,12 +114,13 @@ T = {
     ("Tylko 5 minut", "żeby ruszyć z zadaniem; intencje - „jeśli X, to Y”"),
     ("Body doubling", "wiewiórka, która pracuje obok; łagodne „nadal pracujesz?” po godzinach skupienia"),
     ("Oddech", "dwanaście spokojnych ćwiczeń z kołem, za którym się oddycha - Kwadrat, 4-7-8, Spokój, Westchnienie, 7-11, Rezonans, naprzemiennie nosem, Pszczoła..."),
-    ("Statystyki z żołędziami", "coś się zbiera, nic nie przepada"),
+    ("Statystyki z żołędziami", "coś do zebrania, nic do stracenia"),
    ]),
    ("Ekran główny i widgety", [
     ("Działający timer", "pauza, dalej i stop prosto z ekranu głównego - timer liczy dalej bez swojego ekranu"),
     ("Widgety", "zegar z żołędziami, szybkie notatki, skupienie i czas, szybkie menu „+”, klepsydra Nuts i lista To-Do do odhaczania"),
     ("Karta na ekranie blokady", "co dalej, dzisiejszy fokus, trzy przyciski"),
+    ("Od autora", "dlaczego powstał Squirrel! - na samym dole ekranu głównego"),
    ]),
    ("Alerty", [
     ("Każdy alert po swojemu", "dźwięk i głośność, wibracja, błysk ekranu lub latarki, głos, własne dźwięki"),
