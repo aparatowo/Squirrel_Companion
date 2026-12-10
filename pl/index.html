@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squirrel! mobile - spokojny asystent dla ADHD</title>
+<meta name="description" content="Spokojny asystent zadań, rutyn i skupienia dla osób z ADHD, ślepotą czasową i trudnościami w funkcjach wykonawczych.">
+<link rel="icon" href="../img/head.png">
+<meta property="og:title" content="Squirrel! mobile">
+<meta property="og:description" content="Spokojny asystent zadań, rutyn i skupienia dla osób z ADHD, ślepotą czasową i trudnościami w funkcjach wykonawczych.">
+<meta property="og:image" content="https://aparatowo.github.io/Squirrel_Companion/img/feature.jpg">
+<style>
+  :root { --orange: #e8701a; --orange-dark: #b9520c; --brown: #5a2a0c; --text: #2b2420; --muted: #6d625a;
+          --line: #ece4dc; --soft: #fbf6f1; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { margin: 0; background: #fff; color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 24px 16px 64px; }
+  a { color: var(--orange-dark); }
+  a:hover { color: var(--brown); }
+  .lang { text-align: right; font-size: 0.9rem; }
+  header { text-align: center; }
+  header .logo { display: flex; justify-content: center; align-items: center; gap: 18px; flex-wrap: wrap; }
+  header .emblem { width: 96px; height: auto; }
+  header .wordmark { width: 300px; max-width: 70%; height: auto; }
+  .tagline { font-size: 1.2rem; margin: 16px auto 8px; max-width: 34em; }
+  .sub { color: var(--muted); margin: 0 auto; max-width: 38em; }
+  .play { display: inline-block; margin-top: 16px; padding: 8px 18px; border-radius: 999px; background: var(--soft);
+          border: 1px solid var(--line); color: var(--brown); font-weight: 600; }
+  nav { margin: 22px 0 8px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; }
+  nav a { text-decoration: none; font-weight: 600; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; padding: 18px 2px 10px; scroll-snap-type: x mandatory; }
+  .shots img { width: 180px; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(90,42,12,.18); scroll-snap-align: start; flex: none; }
+  h2 { margin: 48px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--orange); color: var(--brown); font-size: 1.4rem; }
+  h3 { margin: 26px 0 6px; color: var(--brown); font-size: 1.08rem; }
+  .features { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px 26px; }
+  .features li { padding: 4px 0; }
+  .features b { color: var(--brown); }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.95rem; }
+  td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+  td:first-child { font-weight: 600; color: var(--brown); white-space: nowrap; }
+  .side { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .side img { width: 180px; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(90,42,12,.18); }
+  .side p { flex: 1 1 280px; margin: 0; }
+  .card { display: flex; gap: 14px; align-items: center; padding: 14px 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
+  .card img { width: 56px; height: auto; }
+  .note { color: var(--muted); font-size: 0.93rem; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; text-align: center; }
+  @media (max-width: 520px) { td:first-child { white-space: normal; } .shots img { width: 150px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="lang"><a href="../" hreflang="en">English</a></div>
+  <header>
+    <div class="logo"><img class="emblem" src="../img/emblem.png" alt=""><img class="wordmark" src="../img/wordmark.png" alt="Squirrel!"></div>
+    <p class="tagline">Spokojny asystent zadań, rutyn i skupienia dla osób z ADHD, ślepotą czasową i trudnościami w funkcjach wykonawczych.</p>
+    <p class="sub">Bez konta. Bez chmury. Bez reklam. Bez śledzenia. Bez czerwonych serii do stracenia. Twoje notatki i zadania zostają na Twoim telefonie.</p>
+    <span class="play">Wkrótce w Google Play</span>
+    <nav><a href="#features">Co robi</a> <a href="#companion">Companion</a> <a href="#nuts">Nuts</a> <a href="#privacy">Prywatność</a> <a href="#cardputer">Cardputer</a> <a href="#contact">Kontakt</a></nav>
+  </header>
+  <div class="shots">
+    <img src="../img/pl/01-clock.jpg" alt="Zegar i ekran główny" loading="lazy" width="360" height="800">
+    <img src="../img/pl/02-checklist.jpg" alt="Lista kontrolna" loading="lazy" width="360" height="800">
+    <img src="../img/pl/03-full-screen-clock.jpg" alt="Zegar pełnoekranowy" loading="lazy" width="360" height="800">
+    <img src="../img/pl/04-pomodoro.jpg" alt="Pomodoro" loading="lazy" width="360" height="800">
+    <img src="../img/pl/05-statistics.jpg" alt="Statystyki" loading="lazy" width="360" height="800">
+    <img src="../img/pl/06-alerts.jpg" alt="Alerty" loading="lazy" width="360" height="800">
+    <img src="../img/pl/07-nuts-hourglass.jpg" alt="Nuts: klepsydra-drzewo" loading="lazy" width="360" height="800">
+    <img src="../img/pl/08-breathing.jpg" alt="Oddech" loading="lazy" width="360" height="800">
+  </div>
+
+  <h2 id="features">Co robi</h2>
+  <h3>Pamięć</h3>
+  <ul class="features">
+    <li><b>To-Do i listy kontrolne</b> - linie zaczynające się od &gt; to punkty do odhaczenia; zrobione To-Do same trafiają do dziennika sukcesów</li>
+    <li><b>Mind dump</b> - myśl, która krąży w kółko, wyrzucona z głowy w kilka sekund - 200 znaków, Enter, z powrotem</li>
+    <li><b>Notatki</b> - tekstowe, głosowe i ze zdjęciem, z kolorowymi etykietami; kolejność - najnowsze, najstarsze, kolorami, najdłuższe, najkrótsze</li>
+    <li><b>Dziennik sukcesów</b> - lista na każdy dzień tego, co się udało - małe rzeczy też się liczą</li>
+  </ul>
+  <h3>Czas i skupienie</h3>
+  <ul class="features">
+    <li><b>Zegar z paskami</b> - bateria, dzisiejszy fokus, godzina i kwadrans jednym spojrzeniem</li>
+    <li><b>Zegar pełnoekranowy</b> - na biurko albo przy łóżku: ekran nie gaśnie, może zostać na ekranie blokady, nocą przyciemnia się, aplikację można przypiąć</li>
+    <li><b>Rutyny</b> - Zrobione / Pomiń i łagodna drzemka - pominięcie niczego nie psuje; ciche uprzedzenie przed nimi</li>
+    <li><b>Budziki</b> - na ekranie blokady, raz albo w wybrane dni</li>
+    <li><b>Kukułka</b> - cichy sygnał co godzinę na ślepotę czasową, tik co kwadrans</li>
+    <li><b>Timery</b> - Pomodoro z szablonami, Flowtime, trening, minutnik, klepsydra, która sama się odwraca, metronom - wszystko w tle, z wizualnym timerem</li>
+    <li><b>Tylko 5 minut</b> - żeby ruszyć z zadaniem; intencje - „jeśli X, to Y”</li>
+    <li><b>Body doubling</b> - wiewiórka, która pracuje obok; łagodne „nadal pracujesz?” po godzinach skupienia</li>
+    <li><b>Oddech</b> - dwanaście spokojnych ćwiczeń z kołem, za którym się oddycha - Kwadrat, 4-7-8, Spokój, Westchnienie, 7-11, Rezonans, naprzemiennie nosem, Pszczoła...</li>
+    <li><b>Statystyki z żołędziami</b> - coś się zbiera, nic nie przepada</li>
+  </ul>
+  <h3>Ekran główny i widgety</h3>
+  <ul class="features">
+    <li><b>Działający timer</b> - pauza, dalej i stop prosto z ekranu głównego - timer liczy dalej bez swojego ekranu</li>
+    <li><b>Widgety</b> - zegar z żołędziami, szybkie notatki, skupienie i czas, szybkie menu „+”, klepsydra Nuts i lista To-Do do odhaczania</li>
+    <li><b>Karta na ekranie blokady</b> - co dalej, dzisiejszy fokus, trzy przyciski</li>
+  </ul>
+  <h3>Alerty</h3>
+  <ul class="features">
+    <li><b>Każdy alert po swojemu</b> - dźwięk i głośność, wibracja, błysk ekranu lub latarki, głos, własne dźwięki</li>
+    <li><b>Godziny ciszy</b> - osobno dla dźwięku i wibracji</li>
+    <li><b>Opaski i zegarki</b> - każdy alert to zwykłe powiadomienie, więc opaska czy zegarek je dostaje; Wear OS pokazuje Zrobione / Pomiń</li>
+  </ul>
+  <h3>Synchronizacja i kopie</h3>
+  <ul class="features">
+    <li><b>Squirrel! na Cardputerze</b> - rutyny, To-Do, notatki i myśli w obie strony przez Bluetooth, bezpośrednio - bez serwera</li>
+    <li><b>Eksport i import</b> - wybierasz, co trafia do pliku; import scala, przywracanie zastępuje tylko to, co jest w pliku; statystyki do CSV</li>
+    <li><b>Automatyczna kopia</b> - codziennie albo co tydzień do wybranego folderu - także w chmurze</li>
+  </ul>
+  <h3>Wygląd i prywatność</h3>
+  <ul class="features">
+    <li><b>Motywy</b> - ciemny, jasny, ciepły, jak w telefonie - oraz las, pastelowy, wysoki kontrast, nocny ocean</li>
+    <li><b>Dziupla</b> - wybrane części otwierają się tylko odciskiem palca, twarzą albo PIN-em; zapisywanie nowych rzeczy nigdy nie pyta</li>
+    <li><b>Przewodnik uprawnień</b> - co telefon jeszcze blokuje i przycisk do właściwej strony ustawień</li>
+    <li><b>Cztery języki</b> - English, Polski, Français, Deutsch</li>
+  </ul>
+
+  <h2 id="companion">Squirrel! Companion</h2>
+  <p>Jednorazowy zakup - bez abonamentu, nic się nie odnawia. Cała reszta aplikacji jest darmowa, na zawsze; import pliku zawsze jest darmowy.</p>
+  <div class="table-wrap">
+    <table>
+      <tr><td>★ Własne dźwięki</td><td>własne pliki dźwiękowe do każdego alertu</td></tr>
+      <tr><td>★ Eksport do pliku</td><td>częściami, a statystyki do CSV</td></tr>
+      <tr><td>★ Synchronizacja z Cardputerem</td><td>przez Bluetooth, ręcznie albo samoczynnie</td></tr>
+      <tr><td>★ Oddech</td><td>dziewięć ćwiczeń więcej obok trzech darmowych</td></tr>
+      <tr><td>★ Własne menu</td><td>narzędzia, których używasz, na ekranie głównym, w Twojej kolejności</td></tr>
+      <tr><td>★ Kopiowanie i zapis</td><td>To-Do, notatka, myśl, zdjęcie, nagranie</td></tr>
+      <tr><td>★ Automatyczna kopia</td><td>codziennie albo co tydzień, do wybranego folderu</td></tr>
+      <tr><td>★ Szablony</td><td>własne szablony Pomodoro i treningów</td></tr>
+      <tr><td>★ Cztery motywy więcej</td><td>las, pastelowy, wysoki kontrast, nocny ocean</td></tr>
+      <tr><td>★ Dłuższe statystyki</td><td>30, 90 albo 365 dni</td></tr>
+      <tr><td>★ Widget To-Do</td><td>zadania odhaczane prosto na ekranie głównym</td></tr>
+      <tr><td>★ Rutyny w krokach</td><td>plan wizualny, krok po kroku</td></tr>
+      <tr><td>★ Dziupla</td><td>wybrane części otwierają się tylko blokadą telefonu</td></tr>
+    </table>
+  </div>
+
+  <h2 id="nuts">Nuts</h2>
+  <div class="side"><img src="../img/pl/07-nuts-hourglass.jpg" alt="Nuts: klepsydra-drzewo" loading="lazy"><p>Coś dla rąk, gdy głowa odpoczywa. Przelewaj żołędzie i wiewiórki po ekranie, przechylając telefon, albo nakarm wiewiórkę - biegnie tak szybko, jak mocno przechylisz, i goni żołędzie, zanim się wytoczą. Albo zrób z tego klepsydrę na 15 minut do 2 godzin: żołędzie spadają kolejno z korony drzewa i usypują kopczyk na trawie, wiewiórki wspinają się po pniu i sadowią w gałęziach.</p></div>
+
+  <h2 id="privacy">Prywatność</h2>
+  <p>Wszystko, co zapiszesz, nagrasz albo sfotografujesz, zostaje na Twoim telefonie. Nic nie trafia do autora: nie ma serwera, konta ani analityki. Telefon opuszcza tylko to, co sam wybierzesz - plik, który eksportujesz, folder kopii, który wskażesz, synchronizacja Bluetooth z Twoim Cardputerem. Jedyny zakup obsługuje Google Play.</p>
+  <p><a href="../privacy-policy.html#polski">Pełna polityka prywatności</a></p>
+
+  <h2 id="cardputer">Squirrel! na Cardputerze</h2>
+  <p>Squirrel! zaczął się na M5Stack Cardputer ADV - kieszonkowym komputerze z klawiaturą. Telefon synchronizuje się z nim przez Bluetooth, a wersja na Cardputera ma własną stronę:</p>
+  <a class="card" href="https://aparatowo.github.io/Squirrel/"><img src="../img/head.png" alt=""><span><b>Squirrel! na M5Stack Cardputer</b><br>https://aparatowo.github.io/Squirrel/</span></a>
+  <p class="note">Oprogramowanie i dokumentacja: <a href="https://github.com/aparatowo/Squirrel">https://github.com/aparatowo/Squirrel</a></p>
+
+  <h2 id="contact">Kontakt</h2>
+  <p>Pytania, pomysły, błąd do zgłoszenia: <a href="mailto:tarantogatichypirx@gmail.com">tarantogatichypirx@gmail.com</a></p>
+  <p class="note">Squirrel! to narzędzie do organizacji, nie wyrób medyczny: niczego nie diagnozuje ani nie leczy.</p>
+
+  <footer>Squirrel! mobile · Rafał Nitychoruk (Ijon Tichy)</footer>
+</main>
+</body>
+</html>
