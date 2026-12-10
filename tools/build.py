@@ -86,8 +86,9 @@ T = {
   contact="Questions, ideas, a bug to report:",
   medical="Squirrel! is a productivity tool, not a medical device: it does not diagnose or treat anything.",
   footer="Squirrel! mobile · Rafał Nitychoruk (Ijon Tichy)",
-  shots_alt=["The clock and the home screen", "A checklist", "The full-screen clock", "Pomodoro", "Statistics", "Alerts",
-             "Nuts: the tree hourglass", "Breathing"],
+  shots_alt=["The home screen", "The clock, a timer and what comes next", "A checklist", "The full-screen clock", "Pomodoro",
+             "Statistics", "Alerts", "Breathing"],
+  nuts_alt="Nuts: the tree hourglass",
  ),
  "pl": dict(
   lang="pl", title="Squirrel! mobile - spokojny asystent dla ADHD", other=("English", "../"), up="../",
@@ -161,12 +162,14 @@ T = {
   contact="Pytania, pomysły, błąd do zgłoszenia:",
   medical="Squirrel! to narzędzie do organizacji, nie wyrób medyczny: niczego nie diagnozuje ani nie leczy.",
   footer="Squirrel! mobile · Rafał Nitychoruk (Ijon Tichy)",
-  shots_alt=["Zegar i ekran główny", "Lista kontrolna", "Zegar pełnoekranowy", "Pomodoro", "Statystyki", "Alerty",
-             "Nuts: klepsydra-drzewo", "Oddech"],
+  shots_alt=["Ekran główny", "Zegar, timer i to, co dalej", "Lista kontrolna", "Zegar pełnoekranowy", "Pomodoro",
+             "Statystyki", "Alerty", "Oddech"],
+  nuts_alt="Nuts: klepsydra-drzewo",
  ),
 }
 
-SHOTS = ["01-clock", "02-checklist", "03-full-screen-clock", "04-pomodoro", "05-statistics", "06-alerts", "07-nuts-hourglass", "08-breathing"]
+# the store's screenshots (Squirrel_mobile/store/screenshots); the tree hourglass is the website's only (store/web)
+SHOTS = ["01-home", "02-clock", "03-checklist", "04-full-screen-clock", "05-pomodoro", "06-statistics", "07-alerts", "08-breathing"]
 
 STYLE = """
   :root { --orange: #e8701a; --orange-dark: #b9520c; --brown: #5a2a0c; --text: #2b2420; --muted: #6d625a;
@@ -262,7 +265,7 @@ def page(t):
   </div>
 
   <h2 id="nuts">{e(t['h_nuts'])}</h2>
-  <div class="side"><img src="{up}img/{t['lang']}/07-nuts-hourglass.jpg" alt="{e(t['shots_alt'][6])}" loading="lazy"><p>{e(t['nuts'])}</p></div>
+  <div class="side"><img src="{up}img/{t['lang']}/nuts-hourglass.jpg" alt="{e(t['nuts_alt'])}" loading="lazy"><p>{e(t['nuts'])}</p></div>
 
   <h2 id="privacy">{e(t['h_privacy'])}</h2>
   <p>{e(t['privacy'])}</p>
