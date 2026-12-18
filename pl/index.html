@@ -46,6 +46,10 @@
   .card { display: flex; gap: 14px; align-items: center; padding: 14px 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
   .card img { width: 56px; height: auto; }
   .note { color: var(--muted); font-size: 0.93rem; }
+  .play { text-decoration: none; }
+  .button { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--orange); color: #fff;
+            font-weight: 700; text-decoration: none; }
+  .button:hover { background: var(--orange-dark); color: #fff; }
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; text-align: center; }
   @media (max-width: 520px) { td:first-child { white-space: normal; } .shots img { width: 150px; } }
 </style>
@@ -57,8 +61,8 @@
     <div class="logo"><img class="emblem" src="../img/emblem.png" alt=""><img class="wordmark" src="../img/wordmark.png" alt="Squirrel!"></div>
     <p class="tagline">Spokojny asystent zadań, rutyn i skupienia dla osób z ADHD, ślepotą czasową i trudnościami w funkcjach wykonawczych.</p>
     <p class="sub">Bez konta. Bez chmury. Bez reklam. Bez śledzenia. Bez czerwonych serii do stracenia. Twoje notatki i zadania zostają na Twoim telefonie.</p>
-    <span class="play">Wkrótce w Google Play</span>
-    <nav><a href="#features">Co robi</a> <a href="#companion">Companion</a> <a href="#nuts">Nuts</a> <a href="#privacy">Prywatność</a> <a href="#cardputer">Cardputer</a> <a href="#contact">Kontakt</a></nav>
+    <a class="play" href="#test">Wkrótce w Google Play - szukamy testerów</a>
+    <nav><a href="#features">Co robi</a> <a href="#companion">Companion</a> <a href="#nuts">Nuts</a> <a href="#test">Testuj</a> <a href="#privacy">Prywatność</a> <a href="#cardputer">Cardputer</a> <a href="#contact">Kontakt</a></nav>
   </header>
   <div class="shots">
     <img src="../img/pl/01-home.jpg" alt="Ekran główny" loading="lazy" width="360" height="720">
@@ -98,6 +102,7 @@
     <li><b>Działający timer</b> - pauza, dalej i stop prosto z ekranu głównego - timer liczy dalej bez swojego ekranu</li>
     <li><b>Widgety</b> - zegar z żołędziami, szybkie notatki, skupienie i czas, timery, szybkie menu „+”, klepsydra Nuts - a z Companion lista To-Do, kalendarz i zadania na dziś</li>
     <li><b>Karta na ekranie blokady</b> - co dalej, dzisiejszy fokus, trzy przyciski</li>
+    <li><b>Krótki samouczek</b> - kilka stron przy pierwszym uruchomieniu - i zawsze w Ustawienia → Jak to działa</li>
     <li><b>Od autora</b> - dlaczego powstał Squirrel! - na samym dole ekranu głównego</li>
   </ul>
   <h3>Alerty</h3>
@@ -143,6 +148,11 @@
 
   <h2 id="nuts">Nuts</h2>
   <div class="side"><img src="../img/pl/nuts-hourglass.jpg" alt="Nuts: klepsydra-drzewo" loading="lazy"><p>Coś dla rąk, gdy głowa odpoczywa. Przelewaj żołędzie i wiewiórki po ekranie, przechylając telefon, albo nakarm wiewiórkę - biegnie tak szybko, jak mocno przechylisz, i goni żołędzie, zanim się wytoczą. Albo zrób z tego klepsydrę na 15 minut do 2 godzin: żołędzie spadają kolejno z korony drzewa i usypują kopczyk na trawie, wiewiórki wspinają się po pniu i sadowią w gałęziach.</p></div>
+
+  <h2 id="test">Zostań testerem</h2>
+  <p>Zanim Squirrel! trafi do wszystkich, Google Play chce, żeby był testowany przez dwa tygodnie. Jeśli masz telefon z Androidem, napisz - z adresu Gmail swojego konta Google, tego, którego używa Sklep Play. Dostaniesz link, przez który dołączysz do testów i zainstalujesz Squirrel! z Google Play jak każdą aplikację, a aktualizacje przyjdą same. Co zaskoczyło, zepsuło się albo czego brakowało - kilka słów odpowiedzi to najlepsza pomoc.</p>
+  <p><a class="button" href="mailto:tarantogatichypirx@gmail.com?subject=Squirrel!%20tester">Napisz: Squirrel! tester</a></p>
+  <p class="note">Android 8 lub nowszy. Twój adres posłuży tylko do dodania Cię do testów. tarantogatichypirx@gmail.com</p>
 
   <h2 id="privacy">Prywatność</h2>
   <p>Wszystko, co zapiszesz, nagrasz albo sfotografujesz, zostaje na Twoim telefonie. Nic nie trafia do autora: nie ma serwera, konta ani analityki. Telefon opuszcza tylko to, co sam wybierzesz - plik, który eksportujesz, folder kopii, który wskażesz, synchronizacja Bluetooth z Twoim Cardputerem. Jedyny zakup obsługuje Google Play.</p>

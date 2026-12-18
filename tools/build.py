@@ -18,8 +18,8 @@ T = {
   lang="en", title="Squirrel! mobile - a calm ADHD assistant", other=("Polski", "pl/"), up="",
   tagline="A calm To-Do, routine and focus helper for people with ADHD, time blindness and executive dysfunction.",
   sub="No account. No cloud. No ads. No tracking. No red streaks to lose. Your notes and To-Dos stay on your phone.",
-  play="On Google Play soon", nav=[("features", "What it does"), ("companion", "Companion"), ("nuts", "Nuts"),
-                                     ("privacy", "Privacy"), ("cardputer", "Cardputer"), ("contact", "Contact")],
+  play="On Google Play soon - testers wanted", nav=[("features", "What it does"), ("companion", "Companion"), ("nuts", "Nuts"),
+                                     ("test", "Test it"), ("privacy", "Privacy"), ("cardputer", "Cardputer"), ("contact", "Contact")],
   h_features="What it does",
   groups=[
    ("Memory", [
@@ -45,6 +45,7 @@ T = {
     ("The running timer", "pause, next and stop right on the home screen - the timer goes on without its screen"),
     ("Widgets", "a clock with acorns, quick notes, focus and time, timers, a \"+\" quick menu, the Nuts hourglass - and with Companion your To-Dos, the calendar and today's tasks"),
     ("A lock-screen card", "what comes next, today's focus, three buttons"),
+    ("A short tour", "a few pages on the first start - and any time in Settings → How it works"),
     ("From the author", "why Squirrel! exists - at the very bottom of the home screen"),
    ]),
    ("Alerts", [
@@ -76,6 +77,10 @@ T = {
              ("Walnut Vault", "chosen parts open only with the phone's own lock")],
   h_nuts="Nuts",
   nuts="Something for the hands while the head rests. Pour acorns and squirrels around the screen by tilting the phone, or feed a squirrel - it runs as fast as you tilt and chases the acorns before they roll away. Or turn it into an hourglass of 15 minutes to 2 hours: acorns fall one by one from a tree's crown and pile up on the grass, squirrels climb the trunk and settle in the branches.",
+  h_test="Become a tester",
+  test="Before Squirrel! goes out to everyone, Google Play wants it tested for two weeks. If you have an Android phone, write - from the Gmail address of your Google account, the one the Play Store uses. You get a link to join the test and install Squirrel! from Google Play, like any app, and the updates come by themselves. Anything that surprised you, broke or was missing - a line back is the best help.",
+  test_button="Write: Squirrel! tester",
+  test_note="Android 8 or newer. Your address is used only to add you to the test.",
   h_privacy="Privacy",
   privacy="Everything you write, record or photograph stays on your phone. Nothing reaches the developer: there is no server, no account, no analytics. Only what you choose leaves the phone - a file you export, a backup folder you pick, a Bluetooth sync with your own Cardputer. The one purchase is handled by Google Play.",
   privacy_link="The full privacy policy",
@@ -95,8 +100,8 @@ T = {
   lang="pl", title="Squirrel! mobile - spokojny asystent dla ADHD", other=("English", "../"), up="../",
   tagline="Spokojny asystent zadań, rutyn i skupienia dla osób z ADHD, ślepotą czasową i trudnościami w funkcjach wykonawczych.",
   sub="Bez konta. Bez chmury. Bez reklam. Bez śledzenia. Bez czerwonych serii do stracenia. Twoje notatki i zadania zostają na Twoim telefonie.",
-  play="Wkrótce w Google Play", nav=[("features", "Co robi"), ("companion", "Companion"), ("nuts", "Nuts"),
-                                      ("privacy", "Prywatność"), ("cardputer", "Cardputer"), ("contact", "Kontakt")],
+  play="Wkrótce w Google Play - szukamy testerów", nav=[("features", "Co robi"), ("companion", "Companion"), ("nuts", "Nuts"),
+                                      ("test", "Testuj"), ("privacy", "Prywatność"), ("cardputer", "Cardputer"), ("contact", "Kontakt")],
   h_features="Co robi",
   groups=[
    ("Pamięć", [
@@ -122,6 +127,7 @@ T = {
     ("Działający timer", "pauza, dalej i stop prosto z ekranu głównego - timer liczy dalej bez swojego ekranu"),
     ("Widgety", "zegar z żołędziami, szybkie notatki, skupienie i czas, timery, szybkie menu „+”, klepsydra Nuts - a z Companion lista To-Do, kalendarz i zadania na dziś"),
     ("Karta na ekranie blokady", "co dalej, dzisiejszy fokus, trzy przyciski"),
+    ("Krótki samouczek", "kilka stron przy pierwszym uruchomieniu - i zawsze w Ustawienia → Jak to działa"),
     ("Od autora", "dlaczego powstał Squirrel! - na samym dole ekranu głównego"),
    ]),
    ("Alerty", [
@@ -153,6 +159,10 @@ T = {
              ("Dziupla", "wybrane części otwierają się tylko blokadą telefonu")],
   h_nuts="Nuts",
   nuts="Coś dla rąk, gdy głowa odpoczywa. Przelewaj żołędzie i wiewiórki po ekranie, przechylając telefon, albo nakarm wiewiórkę - biegnie tak szybko, jak mocno przechylisz, i goni żołędzie, zanim się wytoczą. Albo zrób z tego klepsydrę na 15 minut do 2 godzin: żołędzie spadają kolejno z korony drzewa i usypują kopczyk na trawie, wiewiórki wspinają się po pniu i sadowią w gałęziach.",
+  h_test="Zostań testerem",
+  test="Zanim Squirrel! trafi do wszystkich, Google Play chce, żeby był testowany przez dwa tygodnie. Jeśli masz telefon z Androidem, napisz - z adresu Gmail swojego konta Google, tego, którego używa Sklep Play. Dostaniesz link, przez który dołączysz do testów i zainstalujesz Squirrel! z Google Play jak każdą aplikację, a aktualizacje przyjdą same. Co zaskoczyło, zepsuło się albo czego brakowało - kilka słów odpowiedzi to najlepsza pomoc.",
+  test_button="Napisz: Squirrel! tester",
+  test_note="Android 8 lub nowszy. Twój adres posłuży tylko do dodania Cię do testów.",
   h_privacy="Prywatność",
   privacy="Wszystko, co zapiszesz, nagrasz albo sfotografujesz, zostaje na Twoim telefonie. Nic nie trafia do autora: nie ma serwera, konta ani analityki. Telefon opuszcza tylko to, co sam wybierzesz - plik, który eksportujesz, folder kopii, który wskażesz, synchronizacja Bluetooth z Twoim Cardputerem. Jedyny zakup obsługuje Google Play.",
   privacy_link="Pełna polityka prywatności",
@@ -210,6 +220,10 @@ STYLE = """
   .card { display: flex; gap: 14px; align-items: center; padding: 14px 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
   .card img { width: 56px; height: auto; }
   .note { color: var(--muted); font-size: 0.93rem; }
+  .play { text-decoration: none; }
+  .button { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--orange); color: #fff;
+            font-weight: 700; text-decoration: none; }
+  .button:hover { background: var(--orange-dark); color: #fff; }
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; text-align: center; }
   @media (max-width: 520px) { td:first-child { white-space: normal; } .shots img { width: 150px; } }
 """
@@ -248,7 +262,7 @@ def page(t):
     <div class="logo"><img class="emblem" src="{up}img/emblem.png" alt=""><img class="wordmark" src="{up}img/wordmark.png" alt="Squirrel!"></div>
     <p class="tagline">{e(t['tagline'])}</p>
     <p class="sub">{e(t['sub'])}</p>
-    <span class="play">{e(t['play'])}</span>
+    <a class="play" href="#test">{e(t['play'])}</a>
     <nav>{nav}</nav>
   </header>
   <div class="shots">
@@ -268,6 +282,11 @@ def page(t):
 
   <h2 id="nuts">{e(t['h_nuts'])}</h2>
   <div class="side"><img src="{up}img/{t['lang']}/nuts-hourglass.jpg" alt="{e(t['nuts_alt'])}" loading="lazy"><p>{e(t['nuts'])}</p></div>
+
+  <h2 id="test">{e(t['h_test'])}</h2>
+  <p>{e(t['test'])}</p>
+  <p><a class="button" href="mailto:{MAIL}?subject=Squirrel!%20tester">{e(t['test_button'])}</a></p>
+  <p class="note">{e(t['test_note'])} {MAIL}</p>
 
   <h2 id="privacy">{e(t['h_privacy'])}</h2>
   <p>{e(t['privacy'])}</p>

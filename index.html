@@ -46,6 +46,10 @@
   .card { display: flex; gap: 14px; align-items: center; padding: 14px 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
   .card img { width: 56px; height: auto; }
   .note { color: var(--muted); font-size: 0.93rem; }
+  .play { text-decoration: none; }
+  .button { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--orange); color: #fff;
+            font-weight: 700; text-decoration: none; }
+  .button:hover { background: var(--orange-dark); color: #fff; }
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; text-align: center; }
   @media (max-width: 520px) { td:first-child { white-space: normal; } .shots img { width: 150px; } }
 </style>
@@ -57,8 +61,8 @@
     <div class="logo"><img class="emblem" src="img/emblem.png" alt=""><img class="wordmark" src="img/wordmark.png" alt="Squirrel!"></div>
     <p class="tagline">A calm To-Do, routine and focus helper for people with ADHD, time blindness and executive dysfunction.</p>
     <p class="sub">No account. No cloud. No ads. No tracking. No red streaks to lose. Your notes and To-Dos stay on your phone.</p>
-    <span class="play">On Google Play soon</span>
-    <nav><a href="#features">What it does</a> <a href="#companion">Companion</a> <a href="#nuts">Nuts</a> <a href="#privacy">Privacy</a> <a href="#cardputer">Cardputer</a> <a href="#contact">Contact</a></nav>
+    <a class="play" href="#test">On Google Play soon - testers wanted</a>
+    <nav><a href="#features">What it does</a> <a href="#companion">Companion</a> <a href="#nuts">Nuts</a> <a href="#test">Test it</a> <a href="#privacy">Privacy</a> <a href="#cardputer">Cardputer</a> <a href="#contact">Contact</a></nav>
   </header>
   <div class="shots">
     <img src="img/en/01-home.jpg" alt="The home screen" loading="lazy" width="360" height="720">
@@ -98,6 +102,7 @@
     <li><b>The running timer</b> - pause, next and stop right on the home screen - the timer goes on without its screen</li>
     <li><b>Widgets</b> - a clock with acorns, quick notes, focus and time, timers, a &quot;+&quot; quick menu, the Nuts hourglass - and with Companion your To-Dos, the calendar and today&#x27;s tasks</li>
     <li><b>A lock-screen card</b> - what comes next, today&#x27;s focus, three buttons</li>
+    <li><b>A short tour</b> - a few pages on the first start - and any time in Settings → How it works</li>
     <li><b>From the author</b> - why Squirrel! exists - at the very bottom of the home screen</li>
   </ul>
   <h3>Alerts</h3>
@@ -143,6 +148,11 @@
 
   <h2 id="nuts">Nuts</h2>
   <div class="side"><img src="img/en/nuts-hourglass.jpg" alt="Nuts: the tree hourglass" loading="lazy"><p>Something for the hands while the head rests. Pour acorns and squirrels around the screen by tilting the phone, or feed a squirrel - it runs as fast as you tilt and chases the acorns before they roll away. Or turn it into an hourglass of 15 minutes to 2 hours: acorns fall one by one from a tree&#x27;s crown and pile up on the grass, squirrels climb the trunk and settle in the branches.</p></div>
+
+  <h2 id="test">Become a tester</h2>
+  <p>Before Squirrel! goes out to everyone, Google Play wants it tested for two weeks. If you have an Android phone, write - from the Gmail address of your Google account, the one the Play Store uses. You get a link to join the test and install Squirrel! from Google Play, like any app, and the updates come by themselves. Anything that surprised you, broke or was missing - a line back is the best help.</p>
+  <p><a class="button" href="mailto:tarantogatichypirx@gmail.com?subject=Squirrel!%20tester">Write: Squirrel! tester</a></p>
+  <p class="note">Android 8 or newer. Your address is used only to add you to the test. tarantogatichypirx@gmail.com</p>
 
   <h2 id="privacy">Privacy</h2>
   <p>Everything you write, record or photograph stays on your phone. Nothing reaches the developer: there is no server, no account, no analytics. Only what you choose leaves the phone - a file you export, a backup folder you pick, a Bluetooth sync with your own Cardputer. The one purchase is handled by Google Play.</p>
