@@ -4,7 +4,7 @@
 <style>body{max-width:760px;margin:0 auto;padding:24px 16px;font:16px/1.6 system-ui,sans-serif;background:#fff6ec;color:#2e1a0c}
 h1{color:#d9650b}h2{color:#23893e;margin-top:2em}li{margin:.3em 0}a{color:#d9650b}hr{border:0;border-top:1px solid #dcc4aa;margin:2em 0}</style></head><body>
 <h1>Squirrel! mobile - Privacy policy / Polityka prywatności</h1>
-<p><em>Last updated / Ostatnia aktualizacja: 2026-12-10</em></p>
+<p><em>Last updated / Ostatnia aktualizacja: 2026-12-22</em></p>
 <h2 id="english">English</h2>
 <p>Squirrel! mobile ("the app") is developed and published by Rafał Nitychoruk (Ijon Tichy). This policy explains how the app handles your data.</p>
 <p><strong>The app collects no personal data of its own.</strong> It has no user accounts, no backend server, no cloud sync, no advertising, and no analytics or tracking libraries (Google Play's billing library is included solely to handle the in-app purchase described below). Nothing you write, record, or photograph in the app is transmitted to the developer or any third party.</p>
@@ -16,6 +16,7 @@ h1{color:#d9650b}h2{color:#23893e;margin-top:2em}li{margin:.3em 0}a{color:#d9650
 <li><em>Copy</em> places the text of a To-Do, note or thought, or a photo, on Android's clipboard, where your keyboard and the app you paste into can read it.</li>
 <li><em>Share</em> (photo note) and <em>To the gallery</em> pass an image to the external app or gallery you select.</li>
 <li><em>Bluetooth sync</em> exchanges your records directly with your own Squirrel! devices (M5Stack Cardputer) paired via PIN/code – phone to device, over the air, with no intermediary server. Records are transferred unencrypted over Bluetooth; the app explicitly warns you about this and advises against syncing sensitive secrets.</li>
+<li><em>Print</em> (<em>Squirrel! Companion</em>, experimental) sends what you choose to print – a To-Do, a note, the To-Do list or a calendar day – as an image straight to your own Bluetooth thermal printer, unencrypted, with no server and no printer maker's app in between. The app remembers only which printer you set up, how it prints, and your printout templates, all on the phone.</li>
 <li><em>Notifications</em> are handled by Android; a companion app for a smartband or smartwatch that you configured yourself may mirror them. The <em>To-Do widget</em> shows your To-Dos on the home screen, unless they are in the Walnut Vault.</li>
 </ul>
 <p><strong>Walnut Vault.</strong> If you protect parts of the app with the <em>Walnut Vault</em> (<em>Squirrel! Companion</em>), opening them asks for your fingerprint, face, PIN or pattern through Android's own lock screen prompt. The app only learns whether the check succeeded; it never receives or stores biometric data.</p>
@@ -23,7 +24,7 @@ h1{color:#d9650b}h2{color:#23893e;margin-top:2em}li{margin:.3em 0}a{color:#d9650
 <ul>
 <li><em>Notifications, exact alarms, full-screen alarm, Do Not Disturb access</em> – delivering reminders, alarms, and timers reliably on time.</li>
 <li><em>Microphone</em> – recording voice notes, active only while you record.</li>
-<li><em>Nearby devices (Bluetooth)</em> – discovering and syncing with your Cardputer; location data is never accessed or used.</li>
+<li><em>Nearby devices (Bluetooth)</em> – discovering and syncing with your Cardputer, and printing on your thermal printer; location data is never accessed or used.</li>
 <li><em>Camera (via the system camera app) and selected photos</em> – attaching images to photo notes.</li>
 <li><em>Foreground service, wake lock, start at boot</em> – keeping timers, the metronome, scheduled reminders and the automatic backup running in the background and after a device reboot.</li>
 <li><em>Biometrics</em> – the Walnut Vault's check, done by Android.</li>
@@ -49,6 +50,7 @@ h1{color:#d9650b}h2{color:#23893e;margin-top:2em}li{margin:.3em 0}a{color:#d9650
 <li><em>Kopiuj</em> umieszcza treść zadania, notatki lub myśli albo zdjęcie w schowku systemu Android, skąd może je odczytać Twoja klawiatura i aplikacja, do której wklejasz.</li>
 <li><em>Udostępnij</em> (notatka ze zdjęciem) oraz <em>Do galerii</em> przekazują zdjęcie do wybranej przez Ciebie zewnętrznej aplikacji lub galerii systemowej.</li>
 <li><em>Synchronizacja Bluetooth</em> wymienia rekordy bezpośrednio z Twoimi własnymi urządzeniami Squirrel! (M5Stack Cardputer) sparowanymi kodem – bezpośrednio między telefonem a urządzeniem, bez żadnego serwera pośrodku. Rekordy są przesyłane bez szyfrowania; aplikacja wyraźnie o tym informuje i odradza synchronizowanie poufnych haseł czy sekretów.</li>
+<li><em>Drukuj</em> (<em>Squirrel! Companion</em>, funkcja eksperymentalna) wysyła to, co wybierzesz do wydruku – zadanie, notatkę, listę To-Do albo dzień z kalendarza – jako obraz bezpośrednio do Twojej własnej drukarki termicznej Bluetooth, bez szyfrowania, bez serwera i bez aplikacji producenta drukarki. Aplikacja zapamiętuje jedynie, która drukarka została skonfigurowana, jak drukuje, oraz Twoje szablony wydruku – wszystko na telefonie.</li>
 <li><em>Powiadomienia</em> są obsługiwane przez system Android; aplikacja opaski lub zegarka, którą sam skonfigurujesz, może przekazywać je dalej. <em>Widget To-Do</em> pokazuje Twoje zadania na ekranie głównym, chyba że są w Dziupli.</li>
 </ul>
 <p><strong>Dziupla.</strong> Jeśli chronisz części aplikacji <em>Dziuplą</em> (<em>Squirrel! Companion</em>), ich otwarcie wymaga odcisku palca, twarzy, PIN-u lub wzoru w systemowym oknie blokady Androida. Aplikacja dowiaduje się jedynie, czy weryfikacja się powiodła; nigdy nie otrzymuje ani nie przechowuje danych biometrycznych.</p>
@@ -56,7 +58,7 @@ h1{color:#d9650b}h2{color:#23893e;margin-top:2em}li{margin:.3em 0}a{color:#d9650
 <ul>
 <li><em>Powiadomienia, dokładne alarmy, alarm na pełnym ekranie, dostęp do trybu Nie przeszkadzać</em> – punktualne dostarczanie przypomnień, budzików i timerów.</li>
 <li><em>Mikrofon</em> – nagrywanie notatek głosowych, aktywny wyłącznie w trakcie nagrywania.</li>
-<li><em>Urządzenia w pobliżu (Bluetooth)</em> – wyszukiwanie i synchronizacja z Twoim Cardputerem; dane lokalizacyjne nie są pobierane ani używane.</li>
+<li><em>Urządzenia w pobliżu (Bluetooth)</em> – wyszukiwanie i synchronizacja z Twoim Cardputerem oraz drukowanie na Twojej drukarce termicznej; dane lokalizacyjne nie są pobierane ani używane.</li>
 <li><em>Aparat (za pośrednictwem systemowej aplikacji aparatu) oraz wybrane zdjęcia</em> – dodawanie obrazów do notatek ze zdjęciem.</li>
 <li><em>Usługa pierwszoplanowa, blokada uśpienia, uruchamianie po starcie systemu</em> – utrzymanie działania timerów, metronomu, zaplanowanych przypomnień i automatycznej kopii zapasowej w tle oraz po ponownym uruchomieniu telefonu.</li>
 <li><em>Biometria</em> – weryfikacja Dziupli, wykonywana przez system Android.</li>
